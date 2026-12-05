@@ -57,13 +57,8 @@ export function ZagovoryApp({ data }: { data: AppData }) {
               className="group flex items-center gap-3 text-left focus-visible:outline-2 focus-visible:outline-ochre rounded"
               aria-label="На главную"
             >
-              <svg width="34" height="34" viewBox="0 0 40 40" className="text-ochre shrink-0" aria-hidden="true">
-                <g fill="none" stroke="currentColor" strokeWidth="1.6">
-                  <rect x="11.5" y="11.5" width="17" height="17" transform="rotate(45 20 20)" />
-                  <rect x="15.5" y="15.5" width="9" height="9" transform="rotate(45 20 20)" fill="currentColor" stroke="none" opacity="0.85" />
-                  <path d="M20 1v6M20 33v6M1 20h6M33 20h6" />
-                </g>
-              </svg>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo.svg" width={34} height={34} alt="" aria-hidden="true" className="shrink-0" />
               <span className="leading-tight">
                 <span className="block font-display text-lg sm:text-xl font-semibold tracking-wide text-ink">
                   Слово оберегающее
